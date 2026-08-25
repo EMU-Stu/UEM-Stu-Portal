@@ -1,2 +1,2 @@
-# EMU-Stu-Portal
-Unified portal for EMU-Stu labs, projects, and student collaboration.
+# UEM-Stu-Portal
+Unified portal for UEM-Stu labs, projects, and student collaboration.
